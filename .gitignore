@@ -7,3 +7,6 @@
 
 # Локальные настройки Claude Code
 .claude/settings.local.json
+
+# Видео и картинки для портфолио (тяжёлые)
+portfolio/

@@ -167,7 +167,7 @@ figure { margin: 0; }
 }
 .hero-sub span { padding-left: 0.5em; } /* уравновешивает трекинг после последней буквы */
 .hero-sub::before, .hero-sub::after { content: ""; height: 1px; width: clamp(40px, 10vw, 160px); background: linear-gradient(90deg, transparent, var(--accent)); }
-.hero-sub::after { transform: scaleX(-1); }
+.hero-sub::after { background: linear-gradient(270deg, transparent, var(--accent)); }
 .hero-media {
   grid-area: media; position: relative; border-radius: var(--r-lg); overflow: hidden; max-width: 100%;
   aspect-ratio: 4 / 5; border: 1px solid var(--line-strong);
@@ -472,8 +472,6 @@ tbody tr:hover { background: rgba(143, 164, 255, .05); }
   .hero-sub::before { transform-origin: right; }
   .hero-sub::after { transform-origin: left; }
   @keyframes line { from { transform: scaleX(0); } }
-  .hero-sub::after { animation-name: line-r; }
-  @keyframes line-r { from { transform: scaleX(0) scaleX(-1); } to { transform: scaleX(-1); } }
 
   /* пульс у «Открыто 24/7» */
   .dot { animation: pulse 2.4s ease-in-out infinite; }
